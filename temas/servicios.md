@@ -175,7 +175,7 @@ directamente o con librerías de tareas como Celery por encima.
 Otros servicios, como servidores web, forman parte más bien de la
 infraestructura, pero en muchos casos se integran de forma directa con
 la aplicación; es el caso de [Green
-Unicorn](https://docs.gunicorn.org/en/stable/index.html) con
+Unicorn](https://gunicorn.org/) con
 aplicaciones web de Python, por ejemplo. No se usan *desde la
 aplicación*, pero en todo caso forma parte de la infraestructura.
 
